@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // Serve the pre-sized WebP files in /public/img as-is, so the Vercel
+  // Image Optimization quota is never used.
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;

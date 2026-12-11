@@ -1,0 +1,13 @@
+{
+  "site": "guanyinyogashala",
+  "industry": "hotel-yoga",
+  "style": { "primary": "#101 Luxury Editorial", "supporting": ["#56 Frosted Glass UI"], "layout": ["#61 Magazine Grid Layout"], "interaction": ["#72 Scroll-Triggered Animation Design", "#59 Kinetic Typography"] },
+  "fonts": ["Montserrat"],
+  "palette": ["#046470", "#b5864a"],
+  "hero": "full-bleed teal shala interior with slow zoom, frosted teal glass panel bottom-left holding logo, title, three price tiles and WhatsApp CTAs",
+  "sections": ["glass-panel full-bleed hero with prices", "live weekly timetable board with today highlighted + offer banner column", "4x4 class type magazine grid with CTA tile on teal", "draggable instructor rail + Kang Xi temple quote band", "contained-ratio poster wall for events", "map + contact split with compact footer"],
+  "motifs": ["lotus-and-waves line mark from the Guan Yin logo as faint watermark"],
+  "components": ["Timetable", "ClassGrid", "TeacherRail", "PosterWall", "GlassHero"],
+  "header": "sticky solid ivory, logo left, menu right, WhatsApp book button",
+  "footer": "single band on deep teal with Tugu mark, links, contact"
+}

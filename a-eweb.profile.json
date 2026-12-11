@@ -1,0 +1,35 @@
+{
+  "site": "guanyinyogashala",
+  "originalUrl": "https://tuguhotels.com/hotels/bali/guan-yin-yoga-shala",
+  "originalDomain": "tuguhotels.com",
+  "siteType": "single-page",
+  "industry": "hotel-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Montserrat", "allowed": ["Montserrat"], "maxFamilies": 1 },
+  "colours": { "brand": ["#046470", "#b5864a"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#56 Frosted Glass UI"],
+    "layout": ["#61 Magazine Grid Layout"],
+    "interaction": ["#72 Scroll-Triggered Animation Design", "#59 Kinetic Typography"]
+  },
+  "notes": [
+    "Sticky solid header so navigation stays reachable; sections sized to 100svh minus header.",
+    "No play/pause buttons, no slide numbers. Spacing between sections 0.",
+    "images.unoptimized true: pre-sized WebP in public/img.",
+    "Email address in footer is the hotel's public enquiry email from the original site."
+  ]
+}
